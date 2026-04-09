@@ -1,0 +1,4 @@
+../Core/Src/buzzer.c:9:6:buzzer_init	0	static
+../Core/Src/buzzer.c:15:6:buzzer_on	0	static
+../Core/Src/buzzer.c:20:6:buzzer_off	0	static
+../Core/Src/buzzer.c:25:6:buzzer_beep	24	static

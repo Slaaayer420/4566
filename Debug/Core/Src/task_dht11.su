@@ -1,0 +1,6 @@
+../Core/Src/task_dht11.c:27:13:delay_us	24	static
+../Core/Src/task_dht11.c:36:17:pulse_in	24	static
+../Core/Src/task_dht11.c:53:13:pin_output	32	static
+../Core/Src/task_dht11.c:66:13:pin_input	32	static
+../Core/Src/task_dht11.c:78:16:dht11_read_bits	360	static
+../Core/Src/task_dht11.c:116:6:task_dht11_run	32	static

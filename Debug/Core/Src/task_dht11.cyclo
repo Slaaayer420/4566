@@ -1,0 +1,6 @@
+../Core/Src/task_dht11.c:27:13:delay_us	2
+../Core/Src/task_dht11.c:36:17:pulse_in	5
+../Core/Src/task_dht11.c:53:13:pin_output	1
+../Core/Src/task_dht11.c:66:13:pin_input	1
+../Core/Src/task_dht11.c:78:16:dht11_read_bits	11
+../Core/Src/task_dht11.c:116:6:task_dht11_run	5

@@ -1,0 +1,5 @@
+../Core/Src/max30102.c:3:26:write_reg	32	static
+../Core/Src/max30102.c:8:26:read_reg	40	static
+../Core/Src/max30102.c:15:9:MAX30102_IsPresent	24	static
+../Core/Src/max30102.c:21:19:MAX30102_Init	24	static
+../Core/Src/max30102.c:38:19:MAX30102_ReadFIFO	48	static
